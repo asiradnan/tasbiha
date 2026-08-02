@@ -6,14 +6,14 @@ plugins {
 
 android {
     namespace = "com.asiradnan.tasbihcounter"
-    compileSdk = 36
+    compileSdk = 37
 
     defaultConfig {
         applicationId = "com.asiradnan.tasbihcounter"
         minSdk = 29
-        targetSdk = 36
-        versionCode = 2
-        versionName = "1.0"
+        targetSdk = 37
+        versionCode = 5
+        versionName = "1.1"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
@@ -21,6 +21,8 @@ android {
     buildTypes {
         release {
             isMinifyEnabled = true
+            isShrinkResources = true
+            ndk.debugSymbolLevel = "full"
             proguardFiles(
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro"
