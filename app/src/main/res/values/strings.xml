@@ -1,3 +1,57 @@
 <resources>
-    <string name="app_name">Tasbih Counter</string>
+    <string name="app_name">Tasbiha</string>
+
+    <!-- Dhikr presets -->
+    <string name="dhikr_general">General</string>
+    <string name="dhikr_subhanallah">SubhanAllah - Glory be to Allah</string>
+    <string name="dhikr_alhamdulillah">Alhamdulillah - Praise be to Allah</string>
+    <string name="dhikr_allahuakbar">AllahuAkbar - Allah is the Greatest</string>
+    <string name="add_custom_dhikr">Add Custom Dhikr…</string>
+
+    <!-- Top bar & settings -->
+    <string name="cd_settings">Settings</string>
+    <string name="cd_history">History</string>
+    <string name="cd_select_dhikr">Select dhikr preset</string>
+    <string name="cd_increment">Increment count</string>
+    <string name="cd_decrement">Decrement count</string>
+    <string name="cd_delete_dhikr">Delete custom dhikr</string>
+
+    <string name="setting_left_hand">Left Hand Mode</string>
+    <string name="setting_theme">Theme: %1$s</string>
+    <string name="setting_language">Language</string>
+    <string name="dialog_language_title">Language</string>
+    <string name="language_system">System Default</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="setting_haptics">Haptic Feedback</string>
+    <string name="setting_sound">Milestone Sound</string>
+    <string name="setting_volume_keys">Volume Key Counting</string>
+    <string name="setting_keep_screen_on">Keep Screen On</string>
+
+    <!-- Counter & reset -->
+    <string name="reset_counter">Reset Counter</string>
+    <string name="snackbar_counter_reset">Counter reset</string>
+    <string name="action_undo">Undo</string>
+    <string name="progress_fraction">%1$d / %2$d</string>
+    <string name="progress_fraction_with_rounds">%1$d / %2$d  ·  Rounds: %3$d</string>
+
+    <!-- Custom dhikr dialog -->
+    <string name="dialog_add_dhikr_title">New Custom Dhikr</string>
+    <string name="field_dhikr_name">Name (e.g. Astaghfirullah)</string>
+    <string name="field_dhikr_arabic">Arabic text (optional)</string>
+    <string name="label_target_count">Target per round</string>
+    <string name="target_unlimited">No limit</string>
+    <string name="field_custom_target">Custom target</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_close">Close</string>
+
+    <!-- History dialog -->
+    <string name="history_title">Dhikr Activity</string>
+    <string name="history_today">Today</string>
+    <string name="history_lifetime">Lifetime</string>
+    <string name="history_recent_days">Recent Days</string>
+    <string name="history_empty">No dhikr recorded yet. Start counting to track your daily progress.</string>
+    <string name="history_clear">Clear History</string>
 </resources>
