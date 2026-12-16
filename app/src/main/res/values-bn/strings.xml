@@ -1,0 +1,58 @@
+<resources>
+    <string name="app_name">তাসবিহা</string>
+
+    <string name="dhikr_general">সাধারণ</string>
+    <string name="dhikr_subhanallah">সুবহানাল্লাহ - আল্লাহর পবিত্রতা</string>
+    <string name="dhikr_alhamdulillah">আলহামদুলিল্লাহ - সকল প্রশংসা আল্লাহর</string>
+    <string name="dhikr_allahuakbar">আল্লাহু আকবার - আল্লাহ সর্বশ্রেষ্ঠ</string>
+    <string name="add_custom_dhikr">কাস্টম জিকির যোগ করুন…</string>
+
+    <string name="cd_settings">সেটিংস</string>
+    <string name="cd_history">ইতিহাস</string>
+    <string name="cd_select_dhikr">জিকির নির্বাচন করুন</string>
+    <string name="cd_increment">গণনা বাড়ান</string>
+    <string name="cd_decrement">গণনা কমান</string>
+    <string name="cd_delete_dhikr">কাস্টম জিকির মুছুন</string>
+
+    <string name="setting_left_hand">বাম হাত মোড</string>
+    <string name="setting_theme">থিম: %1$s</string>
+    <string name="setting_language">ভাষা</string>
+    <string name="dialog_language_title">ভাষা</string>
+    <string name="language_system">সিস্টেম ডিফল্ট</string>
+    <string name="theme_system">সিস্টেম</string>
+    <string name="theme_light">লাইট</string>
+    <string name="theme_dark">ডার্ক</string>
+    <string name="setting_haptics">হ্যাপটিক ফিডব্যাক</string>
+    <string name="setting_sound">মাইলস্টোন সাউন্ড</string>
+    <string name="setting_volume_keys">ভলিউম বাটনে গণনা</string>
+    <string name="setting_keep_screen_on">স্ক্রিন চালু রাখুন</string>
+
+    <string name="reset_counter">কাউন্টার রিসেট</string>
+    <string name="snackbar_counter_reset">কাউন্টার রিসেট করা হয়েছে</string>
+    <string name="action_undo">আনডু</string>
+    <string name="progress_fraction">%1$d / %2$d</string>
+    <string name="progress_fraction_with_rounds">%1$d / %2$d  ·  রাউন্ড: %3$d</string>
+
+    <string name="dialog_add_dhikr_title">নতুন কাস্টম জিকির</string>
+    <string name="field_dhikr_name">নাম (যেমন: আস্তাগফিরুল্লাহ)</string>
+    <string name="field_dhikr_arabic">আরবি লেখা (ঐচ্ছিক)</string>
+    <string name="label_target_count">প্রতি রাউন্ডে লক্ষ্য</string>
+    <string name="target_unlimited">সীমাহীন</string>
+    <string name="field_custom_target">কাস্টম লক্ষ্য</string>
+    <string name="action_save">সংরক্ষণ</string>
+    <string name="action_cancel">বাতিল</string>
+    <string name="action_close">বন্ধ করুন</string>
+
+    <string name="history_title">জিকিরের ইতিহাস</string>
+    <string name="history_today">আজ</string>
+    <string name="history_lifetime">মোট</string>
+    <string name="history_recent_days">সাম্প্রতিক দিনগুলো</string>
+    <string name="history_empty">এখনো কোনো জিকির রেকর্ড হয়নি। দৈনিক অগ্রগতি দেখতে গণনা শুরু করুন।</string>
+    <string name="history_clear">ইতিহাস মুছুন</string>
+
+    <string name="setting_about">অ্যাপ সম্পর্কে</string>
+    <string name="about_version">ভার্সন %1$s</string>
+    <string name="about_description">আসির আদনান নির্মিত শান্ত, অফলাইন ও বিজ্ঞাপনমুক্ত ডিজিটাল তাসবিহ।</string>
+    <string name="about_website">ওয়েবসাইট</string>
+    <string name="about_developer">ডেভেলপার</string>
+</resources>

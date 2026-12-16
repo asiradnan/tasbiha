@@ -1,0 +1,58 @@
+<resources>
+    <string name="app_name">Tasbiha</string>
+
+    <string name="dhikr_general">Umum</string>
+    <string name="dhikr_subhanallah">SubhanAllah - Maha Suci Allah</string>
+    <string name="dhikr_alhamdulillah">Alhamdulillah - Segala Puji bagi Allah</string>
+    <string name="dhikr_allahuakbar">AllahuAkbar - Allah Maha Besar</string>
+    <string name="add_custom_dhikr">Tambah Zikir Tersuai…</string>
+
+    <string name="cd_settings">Tetapan</string>
+    <string name="cd_history">Sejarah</string>
+    <string name="cd_select_dhikr">Pilih zikir</string>
+    <string name="cd_increment">Tambah kiraan</string>
+    <string name="cd_decrement">Kurangkan kiraan</string>
+    <string name="cd_delete_dhikr">Padam zikir tersuai</string>
+
+    <string name="setting_left_hand">Mod Tangan Kiri</string>
+    <string name="setting_theme">Tema: %1$s</string>
+    <string name="setting_language">Bahasa</string>
+    <string name="dialog_language_title">Bahasa</string>
+    <string name="language_system">Lalai Sistem</string>
+    <string name="theme_system">Sistem</string>
+    <string name="theme_light">Cerah</string>
+    <string name="theme_dark">Gelap</string>
+    <string name="setting_haptics">Maklum Balas Haptik</string>
+    <string name="setting_sound">Bunyi Sasaran</string>
+    <string name="setting_volume_keys">Kira dengan Butang Kelantangan</string>
+    <string name="setting_keep_screen_on">Kekalkan Skrin Menyala</string>
+
+    <string name="reset_counter">Set Semula</string>
+    <string name="snackbar_counter_reset">Kiraan ditetapkan semula</string>
+    <string name="action_undo">Buat Asal</string>
+    <string name="progress_fraction">%1$d / %2$d</string>
+    <string name="progress_fraction_with_rounds">%1$d / %2$d  ·  Pusingan: %3$d</string>
+
+    <string name="dialog_add_dhikr_title">Zikir Tersuai Baharu</string>
+    <string name="field_dhikr_name">Nama (cth. Astaghfirullah)</string>
+    <string name="field_dhikr_arabic">Teks Arab (pilihan)</string>
+    <string name="label_target_count">Sasaran setiap pusingan</string>
+    <string name="target_unlimited">Tiada had</string>
+    <string name="field_custom_target">Sasaran tersuai</string>
+    <string name="action_save">Simpan</string>
+    <string name="action_cancel">Batal</string>
+    <string name="action_close">Tutup</string>
+
+    <string name="history_title">Aktiviti Zikir</string>
+    <string name="history_today">Hari Ini</string>
+    <string name="history_lifetime">Jumlah</string>
+    <string name="history_recent_days">Hari Terkini</string>
+    <string name="history_empty">Tiada zikir direkodkan lagi. Mula mengira untuk menjejak kemajuan harian.</string>
+    <string name="history_clear">Padam Sejarah</string>
+
+    <string name="setting_about">Perihal</string>
+    <string name="about_version">Versi %1$s</string>
+    <string name="about_description">Tasbih digital offline tanpa iklan yang dibina oleh Asir Adnan.</string>
+    <string name="about_website">Laman Web</string>
+    <string name="about_developer">Pembangun</string>
+</resources>

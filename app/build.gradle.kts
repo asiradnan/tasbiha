@@ -18,8 +18,8 @@ android {
         applicationId = "com.asiradnan.tasbihcounter"
         minSdk = 29
         targetSdk = 37
-        versionCode = 6
-        versionName = "2.0"
+        versionCode = 8
+        versionName = "2.2"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }

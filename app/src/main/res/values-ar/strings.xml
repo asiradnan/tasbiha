@@ -1,0 +1,58 @@
+<resources>
+    <string name="app_name">تسبيحة</string>
+
+    <string name="dhikr_general">عام</string>
+    <string name="dhikr_subhanallah">سبحان الله</string>
+    <string name="dhikr_alhamdulillah">الحمد لله</string>
+    <string name="dhikr_allahuakbar">الله أكبر</string>
+    <string name="add_custom_dhikr">إضافة ذكر مخصص…</string>
+
+    <string name="cd_settings">الإعدادات</string>
+    <string name="cd_history">السجل</string>
+    <string name="cd_select_dhikr">اختيار الذكر</string>
+    <string name="cd_increment">زيادة العداد</string>
+    <string name="cd_decrement">إنقاص العداد</string>
+    <string name="cd_delete_dhikr">حذف الذكر المخصص</string>
+
+    <string name="setting_left_hand">وضع اليد اليسرى</string>
+    <string name="setting_theme">المظهر: %1$s</string>
+    <string name="setting_language">اللغة</string>
+    <string name="dialog_language_title">اللغة</string>
+    <string name="language_system">لغة النظام</string>
+    <string name="theme_system">النظام</string>
+    <string name="theme_light">فاتح</string>
+    <string name="theme_dark">داكن</string>
+    <string name="setting_haptics">الاهتزاز اللمسي</string>
+    <string name="setting_sound">صوت الإتمام</string>
+    <string name="setting_volume_keys">العد بأزرار الصوت</string>
+    <string name="setting_keep_screen_on">إبقاء الشاشة مضاءة</string>
+
+    <string name="reset_counter">إعادة التعيين</string>
+    <string name="snackbar_counter_reset">تمت إعادة تعيين العداد</string>
+    <string name="action_undo">تراجع</string>
+    <string name="progress_fraction">%1$d / %2$d</string>
+    <string name="progress_fraction_with_rounds">%1$d / %2$d  ·  الجولات: %3$d</string>
+
+    <string name="dialog_add_dhikr_title">ذكر مخصص جديد</string>
+    <string name="field_dhikr_name">الاسم (مثلاً: أستغفر الله)</string>
+    <string name="field_dhikr_arabic">النص العربي (اختياري)</string>
+    <string name="label_target_count">الهدف لكل جولة</string>
+    <string name="target_unlimited">بلا حد</string>
+    <string name="field_custom_target">هدف مخصص</string>
+    <string name="action_save">حفظ</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_close">إغلاق</string>
+
+    <string name="history_title">نشاط الذكر</string>
+    <string name="history_today">اليوم</string>
+    <string name="history_lifetime">الإجمالي</string>
+    <string name="history_recent_days">الأيام الأخيرة</string>
+    <string name="history_empty">لا يوجد سجل بعد. ابدأ التسبيح لتتبع تقدمك اليومي.</string>
+    <string name="history_clear">مسح السجل</string>
+
+    <string name="setting_about">حول التطبيق</string>
+    <string name="about_version">الإصدار %1$s</string>
+    <string name="about_description">سبحة إلكترونية هادئة بدون إنترنت أو إعلانات، من تطوير أسير عدنان.</string>
+    <string name="about_website">الموقع الإلكتروني</string>
+    <string name="about_developer">المطوّر</string>
+</resources>
