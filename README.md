@@ -1,4 +1,4 @@
-# <img src="app/src/main/ic_launcher-playstore.png" alt="Tasbiha Logo" height="40" align="center"> Tasbiha: Offline Dhikr Counter
+# <img src="store/icon/play-store-512.png" alt="Tasbiha Logo" height="40" align="center"> Tasbiha: Offline Dhikr Counter
 
 Offline digital tasbih Android app for counting daily dhikr, built with Kotlin and Jetpack Compose. Designed for one-handed use with Arabic dhikr presets, custom dhikr targets, daily history, adaptive tablet/landscape support, in-app language switching, and zero permissions.
 
@@ -7,9 +7,9 @@ Website: [tasbiha.asiradnan.com](https://tasbiha.asiradnan.com) · [Google Play]
 ## Screenshots
 
 <p align="center">
-  <img src="screenshots%20and%20media/phone/light_light_right.png" alt="Right-Hand Mode (Light)" width="210" />
-  <img src="screenshots%20and%20media/phone/light_light_left.png" alt="Left-Hand Mode (Light)" width="210" />
-  <img src="screenshots%20and%20media/phone/dark_dark_right.png" alt="Dark Mode" width="210" />
+  <img src="store/screenshots/phone/light_right.png" alt="Right-Hand Mode (Light)" width="210" />
+  <img src="store/screenshots/phone/light_left.png" alt="Left-Hand Mode (Light)" width="210" />
+  <img src="store/screenshots/phone/dark_right.png" alt="Dark Mode" width="210" />
 </p>
 
 ## Key Features
